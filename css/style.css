@@ -112,10 +112,10 @@ body{
     background-size: cover  ;
 }
 .right-ad{
+    margin-left: 3px;
     display: grid;
     grid-template-columns: 110px 110px;
     grid-template-rows: repeat(2,110px);
-    /* gap: 3px; */
     column-gap: 3px;
     row-gap: 2px;
 }
@@ -282,6 +282,7 @@ color: var(--color-orange);
     margin-left: 10px;
     width: 130px;
     text-align: center;
+    text-decoration: none;
 }
 .foot{
     display: flex;
